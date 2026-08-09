@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SILTCP Education | Smart I Learn The Career Point</title>
+<meta name="description" content="SILTCP Education - Computer Education, IT Skills, Mobile Repairing, Electrician Training, Online Programs and Career Support.">
+<style>
+:root{--blue:#0754b8;--cyan:#08a9e8;--navy:#071b35;--bg:#f4f8fd;--text:#24364b;--white:#fff;--green:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}.top{background:var(--navy);color:#fff;padding:8px 5%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px}.top b{color:#73d7ff}
+nav{height:72px;position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 3px 18px #0001;padding:0 5%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;font-size:28px;color:var(--blue)}.logo span{color:var(--cyan)}
+.menu{display:flex;align-items:center;gap:22px;list-style:none;font-weight:700}.menu a:hover{color:var(--cyan)}
+.btn{display:inline-block;border:0;border-radius:9px;padding:12px 20px;background:var(--blue);color:#fff;font-weight:800;cursor:pointer}.btn.cyan{background:var(--cyan)}.btn.green{background:var(--green)}
+.hero{padding:85px 5%;background:linear-gradient(120deg,#063b87,#08a9e8);color:#fff;display:grid;grid-template-columns:1.25fr .75fr;gap:45px;align-items:center}.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:12px 0 18px}.hero p{font-size:18px;max-width:700px}.heroCard{padding:30px;border:1px solid #ffffff45;background:#ffffff15;border-radius:22px;backdrop-filter:blur(10px)}.heroCard h2{margin-bottom:10px}.heroCard hr{border:0;border-top:1px solid #ffffff40;margin:18px 0}
+section{padding:72px 5%}.title{text-align:center;margin-bottom:40px}.title h2{font-size:36px;color:var(--navy)}.title p{color:#64748b;margin-top:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:#fff;border:1px solid #e2e8f0;border-radius:17px;padding:25px;box-shadow:0 10px 28px #0754b80b}.card h3{color:var(--blue);margin-bottom:8px}.soft{background:var(--bg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:30px}.stat{background:#fff;padding:22px;border-radius:14px;text-align:center;box-shadow:0 7px 22px #0000000a}.stat strong{font-size:31px;color:var(--blue);display:block}
+.notice{margin:18px auto 0;max-width:900px;padding:13px 18px;border-left:5px solid var(--cyan);background:#eaf8ff;border-radius:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{padding:24px;border-radius:15px;background:#fff;border:1px solid #e2e8f0}.num{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:12px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.box{padding:28px;background:var(--bg);border-radius:17px}.box p{margin:9px 0}input,select,textarea{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:9px;margin:7px 0 14px;font:inherit}
+.cta{background:var(--navy);color:#fff;text-align:center}.cta h2{font-size:38px;margin-bottom:8px}
+footer{background:#041224;color:#cbd5e1;padding:45px 5% 18px}.foot{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}.foot h3{color:#fff;margin-bottom:12px}.foot li{list-style:none;margin:6px 0}.copy{border-top:1px solid #ffffff1f;margin-top:30px;padding-top:17px;text-align:center;font-size:13px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--green);color:#fff;border-radius:50px;padding:13px 19px;font-weight:900;box-shadow:0 8px 25px #0003}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:100;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modalbox{background:#fff;max-width:440px;width:100%;padding:30px;border-radius:18px;position:relative}.close{position:absolute;right:17px;top:9px;font-size:29px;cursor:pointer}
+.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1;padding:10px;border:1px solid #dbe3ed;border-radius:8px;background:#fff;font-weight:700}.tabs button.active{background:var(--blue);color:#fff}
+@media(max-width:850px){.hero,.contact{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.stats,.steps{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}.menu{display:none}}
+@media(max-width:520px){.grid,.stats,.steps,.foot{grid-template-columns:1fr}.hero{padding:60px 5%}.heroCard{margin-top:5px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+ <span>Our CSR Partner: <b>RICONEX LIFE CARE</b></span>
+ <span><a href="#apply">Register for Virtual Online Program</a> | <a href="#careers">Careers</a></span>
+</div>
+
+<nav>
+ <a class="logo" href="#home"><img src="siltcp-logo.jpg" alt="SILTCP Logo" style="height:54px;width:auto;display:block;object-fit:contain"></a>
+ <ul class="menu">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#programs">Programs</a></li>
+  <li><a href="#admission">Admission</a></li><li><a href="#certificate">Certificate</a></li><li><a href="#contact">Contact</a></li>
+  <li><button class="btn" onclick="openModal('employee')">Employee Login</button></li>
+ </ul>
+</nav>
+
+<header class="hero" id="home">
+ <div>
+  <small style="font-weight:900;letter-spacing:1px">SMART I LEARN THE CAREER POINT</small>
+  <h1>Skills That Build<br>Your Career.</h1>
+  <p>SILTCP Education provides practical, career-focused learning in computer education, IT skills, mobile repairing, electrician training and online programs.</p>
+  <div style="margin-top:26px"><a class="btn cyan" href="#programs">Explore Programs</a> <a class="btn" style="background:#fff;color:#0754b8;margin-left:8px" href="#admission">Apply Now</a></div>
+ </div>
+ <div class="heroCard">
+  <h2>🎓 Admissions Open</h2><p>Start your skill-development journey with SILTCP.</p><hr>
+  <p>📞 <b>7850078738</b></p><p>🌐 <b>SILTCPEDUCATION.IN</b></p><p>🤝 <b>CSR Partner:</b> RICONEX LIFE CARE</p>
+  <div style="margin-top:18px"><a class="btn green" href="https://wa.me/917850078738" target="_blank">WhatsApp Enquiry</a></div>
+ </div>
+</header>
+
+<section id="about" class="soft">
+ <div class="title"><h2>About SILTCP</h2><p>Education • Skills • Career Development</p></div>
+ <div style="max-width:1000px;margin:auto;font-size:17px">
+  <p><b>SILTCP (Smart I Learn The Career Point)</b> is an education and skill-development organisation focused on practical, accessible and career-oriented learning.</p>
+  <p style="margin-top:15px">Our objective is to help learners develop useful digital and technical skills through structured training, practical learning, assessment and certification support.</p>
+  <div class="stats">
+   <div class="stat"><strong>900+</strong>Training Centers*</div><div class="stat"><strong>Skill</strong>Focused Learning</div>
+   <div class="stat"><strong>Online</strong>Programs</div><div class="stat"><strong>India</strong>Reach</div>
+  </div>
+  <div class="notice">*Update organisational figures and claims with officially verified data before publishing.</div>
+ </div>
+</section>
+
+<section id="programs">
+ <div class="title"><h2>Our Programs</h2><p>Practical courses for learners and career seekers.</p></div>
+ <div class="grid">
+  <div class="card"><h3>💻 Computer Education</h3><p>Computer fundamentals and practical digital learning for beginners and students.</p></div>
+  <div class="card"><h3>🧠 IT & Digital Skills</h3><p>Useful digital skills for education, employment and everyday professional work.</p></div>
+  <div class="card"><h3>📱 Mobile Repairing</h3><p>Hands-on training focused on mobile hardware, troubleshooting and repair skills.</p></div>
+  <div class="card"><h3>⚡ Electrician Training</h3><p>Practical electrical skills with attention to safe working practices.</p></div>
+  <div class="card"><h3>🌐 Virtual Online Program</h3><p>Flexible online learning options for students from different locations.</p></div>
+  <div class="card"><h3>🎯 Career Support</h3><p>Career guidance and placement-related information for eligible learners.</p></div>
+ </div>
+</section>
+
+<section class="soft" id="admission">
+ <div class="title"><h2>Online Admission</h2><p>Fill the form and our team can contact you.</p></div>
+ <div class="contact">
+  <div class="box"><h3>Admission Process</h3>
+   <div class="steps" style="grid-template-columns:1fr 1fr;margin-top:18px">
+    <div class="step"><div class="num">1</div><b>Apply</b><p>Submit your enquiry.</p></div>
+    <div class="step"><div class="num">2</div><b>Confirm</b><p>Choose your program.</p></div>
+    <div class="step"><div class="num">3</div><b>Payment</b><p>Use official payment details.</p></div>
+    <div class="step"><div class="num">4</div><b>Start</b><p>Begin your training.</p></div>
+   </div>
+  </div>
+  <form class="box" id="admissionForm" onsubmit="sendAdmission(event)">
+   <h3>Admission Enquiry</h3>
+   <input id="name" required placeholder="Full Name">
+   <input id="phone" required type="tel" placeholder="Mobile Number">
+   <select id="course" required><option value="">Select Program</option><option>Computer Education</option><option>IT & Digital Skills</option><option>Mobile Repairing</option><option>Electrician Training</option><option>Virtual Online Program</option></select>
+   <textarea id="message" rows="3" placeholder="Message (optional)"></textarea>
+   <button class="btn green" style="width:100%">Submit via WhatsApp</button>
+  </form>
+ </div>
+</section>
+
+<section id="payment">
+ <div class="title"><h2>Online Payment</h2><p>Use only your official verified payment details.</p></div>
+ <div class="card" style="max-width:620px;margin:auto;text-align:center">
+  <h3>Payment / Admission Fee</h3>
+  <p style="margin:12px 0">Replace this section with your official UPI ID and QR image before going live.</p>
+  <div style="text-align:center;margin:15px 0">
+   <img src="payment-qr.png" alt="SILTCP Payment QR Code" style="width:min(330px,100%);border-radius:14px;box-shadow:0 8px 25px #0002">
+   <p style="margin-top:10px"><b>UPI ID: shivamphn78@oksbi</b></p>
+   <small>Scan the QR code using any UPI app to make a payment.</small>
+  </div>
+  <a class="btn green" href="upi://pay?pa=shivamphn78@oksbi&pn=Shivam%20Thakur&cu=INR" style="width:100%;text-align:center">Pay with UPI App</a>
+ </div>
+</section>
+
+<section class="soft" id="certificate">
+ <div class="title"><h2>Certificate Verification</h2><p>Verify a SILTCP certificate.</p></div>
+ <div class="card" style="max-width:600px;margin:auto">
+  <input id="certNo" placeholder="Enter Certificate Number">
+  <button class="btn" style="width:100%" onclick="verifyCertificate()">Verify Certificate</button>
+  <p id="certResult" style="margin-top:15px;text-align:center;font-weight:700"></p>
+ </div>
+</section>
+
+<section id="center">
+ <div class="title"><h2>Training Center & Partner Network</h2><p>Be a part of the SILTCP learning network.</p></div>
+ <div class="grid">
+  <div class="card"><h3>Center Registration</h3><p>For new training-center enquiries, contact the SILTCP team for eligibility and process information.</p><a class="btn" href="#contact">Contact Team</a></div>
+  <div class="card"><h3>Student Support</h3><p>Get support for admission, programs, learning resources and certification.</p><a class="btn" href="https://wa.me/917850078738" target="_blank">WhatsApp Support</a></div>
+  <div class="card"><h3>CSR Partner</h3><p><b>RICONEX LIFE CARE</b> — community-focused partnership section.</p></div>
+ </div>
+</section>
+
+<section id="careers" class="soft">
+ <div class="title"><h2>Careers & Placements</h2><p>Opportunities and placement support.</p></div>
+ <div class="grid">
+  <div class="card"><h3>Apply for Placement</h3><p>Submit your details for future placement opportunities.</p><a class="btn" href="#contact">Apply</a></div>
+  <div class="card"><h3>Career Opportunities</h3><p>Check upcoming roles, internships and training opportunities announced by SILTCP.</p></div>
+  <div class="card"><h3>Testimonials</h3><p>Student and partner testimonials can be added here after verification.</p></div>
+ </div>
+</section>
+
+<section class="cta" id="apply">
+ <h2>Be A Part Of SILTCP</h2><p style="margin:8px 0 23px">Start learning. Build practical skills. Move toward your career goals.</p>
+ <a class="btn cyan" href="#admission">Apply Now</a>
+</section>
+
+<section id="contact">
+ <div class="title"><h2>Contact Us</h2><p>We are ready to help.</p></div>
+ <div class="contact">
+  <div class="box">
+   <h3>SILTCP Education</h3>
+   <p>📞 <b><a href="tel:7850078738">7850078738</a></b></p>
+   <p>🌐 <b>SILTCPEDUCATION.IN</b></p><p>🤝 <b>CSR Partner:</b> RICONEX LIFE CARE</p>
+   <p>Programs: Computer Education, IT Skills, Mobile Repairing, Electrician Training & Online Programs.</p>
+   <a class="btn green" href="https://wa.me/917850078738" target="_blank">Chat on WhatsApp</a>
+  </div>
+  <form class="box" onsubmit="sendContact(event)">
+   <h3>Quick Enquiry</h3><input id="qname" required placeholder="Your Name"><input id="qphone" required type="tel" placeholder="Mobile Number"><textarea id="qmsg" rows="4" placeholder="How can we help?"></textarea><button class="btn" style="width:100%">Send Enquiry</button>
+  </form>
+ </div>
+</section>
+
+<footer>
+ <div class="foot">
+  <div><h3>SILTCP</h3><p>Smart I Learn The Career Point — skill-based education and career development.</p></div>
+  <div><h3>Company</h3><ul><li><a href="#about">About Us</a></li><li><a href="#programs">Programs</a></li><li><a href="#center">Center</a></li><li><a href="#careers">Careers</a></li></ul></div>
+  <div><h3>Support</h3><ul><li><a href="#admission">Admission</a></li><li><a href="#certificate">Certificate</a></li><li><a href="#payment">Payment</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h3>Legal</h3><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms</a></li><li><a href="#">Sitemap</a></li></ul></div>
+ </div>
+ <div class="copy">© 2026 SILTCPEDUCATION.IN. All Rights Reserved.</div>
+</footer>
+
+<a class="float" href="https://wa.me/917850078738" target="_blank">💬 WhatsApp</a>
+
+<div class="modal" id="modal">
+ <div class="modalbox">
+  <span class="close" onclick="closeModal()">×</span>
+  <div id="employeePanel">
+   <h2 style="color:#0754b8">Employee Login</h2><p style="color:#64748b;margin-bottom:15px">Secure employee portal</p>
+   <input id="empid" placeholder="Employee ID"><input id="emppass" type="password" placeholder="Password">
+   <button class="btn" style="width:100%" onclick="employeeLogin()">Login</button><p id="empmsg" style="margin-top:12px;text-align:center"></p>
+  </div>
+ </div>
+</div>
+
+<script>
+let CSRF='';
+async function getCSRF(){try{const r=await fetch('api.php?action=csrf');const j=await r.json();CSRF=j.csrf||'';}catch(e){}}
+getCSRF();
+
+async function employeeLogin(){
+ const id=document.getElementById('empid').value.trim(), p=document.getElementById('emppass').value;
+ const msg=document.getElementById('empmsg');
+ if(!id||!p){msg.textContent='Please enter Employee ID and Password.';return;}
+ try{
+  const r=await fetch('api.php?action=login',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':CSRF},body:JSON.stringify({employee_id:id,password:p})});
+  const j=await r.json();
+  if(j.ok){msg.textContent='Login successful. Welcome '+j.employee.name+'.';setTimeout(()=>location.href='employee-dashboard.php',500);}
+  else msg.textContent=j.error||'Login failed.';
+ }catch(e){msg.textContent='Server connection error.';}
+}
+async function verifyCertificate(){
+ const no=document.getElementById('certNo').value.trim(), out=document.getElementById('certResult');
+ if(!no){out.textContent='Please enter a certificate number.';return;}
+ try{
+  const r=await fetch('api.php?action=verify_certificate',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':CSRF},body:JSON.stringify({certificate_no:no})});
+  const j=await r.json();
+  if(j.found){
+   const c=j.certificate; out.innerHTML=(c.status==='VALID'?'✅ <b>VALID CERTIFICATE</b>':'❌ <b>REVOKED CERTIFICATE</b>')+'<br>Student: '+escapeHtml(c.student_name)+'<br>Course: '+escapeHtml(c.course)+'<br>Issue Date: '+escapeHtml(c.issue_date||'—');
+  }else out.textContent='❌ Certificate not found.';
+ }catch(e){out.textContent='Server connection error.';}
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));}
+async function saveEnquiry(data){
+ try{await fetch('api.php?action=enquiry',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':CSRF},body:JSON.stringify(data)});}catch(e){}
+}
+function sendAdmission(e){
+ e.preventDefault();
+ const data={name:document.getElementById('name').value,phone:document.getElementById('phone').value,course:document.getElementById('course').value,message:document.getElementById('message').value};
+ saveEnquiry(data);
+ const text='SILTCP Admission Enquiry
+Name: '+data.name+'
+Mobile: '+data.phone+'
+Program: '+data.course+'
+Message: '+data.message;
+ window.open('https://wa.me/917850078738?text='+encodeURIComponent(text),'_blank');
+}
+function sendContact(e){
+ e.preventDefault();
+ const data={name:document.getElementById('qname').value,phone:document.getElementById('qphone').value,course:'General Enquiry',message:document.getElementById('qmsg').value};
+ saveEnquiry(data);
+ window.open('https://wa.me/917850078738?text='+encodeURIComponent('SILTCP Quick Enquiry
+Name: '+data.name+'
+Mobile: '+data.phone+'
+Message: '+data.message),'_blank');
+}
+function openModal(){document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+</script>
+</body>
+</html>
